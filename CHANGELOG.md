@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.2.5
+
+### Changed
+
+- Dependency updates (vue, vue-router, postcss, @types/*); `nuxt` peer dependency is now `^4.6.4`.
+- `bun.lock` is the only lockfile; `package-lock.json` was removed.
+
+### Fixed
+
+- `tailwindcss` is back on `^3.4.1`. The bump to `^4.0.0` was never used (`@nuxtjs/tailwindcss` 6 and the design system bring Tailwind 3) and only added a second Tailwind to dashboards.
+
 ## 0.2.4
 
 ### Added

@@ -1,6 +1,6 @@
 {
   "name": "bs-dashboard-base",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "Nuxt layer providing reusable dashboard components and layouts for Kanton Basel-Stadt",
   "type": "module",
   "license": "GPL-3.0",
@@ -27,7 +27,7 @@
     "d3-scale": "^4.0.2",
     "d3-selection": "^3.0.0",
     "d3-shape": "^3.2.0",
-    "tailwindcss": "^4.0.0",
+    "tailwindcss": "^3.4.1",
     "v-calendar": "^3.1.2"
   },
   "devDependencies": {
